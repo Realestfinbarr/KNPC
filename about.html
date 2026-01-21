@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | King of Nations Church-Transforming Lives Through Christ</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+    <section class="head">
+        <section class="header">
+            <nav>
+                <ul class="sidebar">
+                    <li onclick=hideSidebar()><a href="#"><svg id="toggle" xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="http://www.youtube.com/@kingjesusvineyard6891" target="_blank">LIVESTREAM</a></li>
+                    <li><a href="contact.html">LOCATE US</a></li>
+                </ul>
+                <ul>
+                    <div class="logo"><a href="index.html"><img src="image/KJV_MEDIA_CREW_20211123_124934-removebg-preview (1).png" alt=""></a></div>
+                    <li class="hideOnMobile"><a href="index.html">HOME</a></li>
+                    <li class="hideOnMobile"><a href="http://www.youtube.com/@kingjesusvineyard6891" target="_blank">LIVESTREAM</a></li>
+                    <li class="hideOnMobile"><a href="contact.html">LOCATE US</a></li>
+                    <li class="menu-btn" onclick=showSidebar()><a href="#"><svg id="toogle" xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+                </ul>
+            </nav>
+        </section>
+        <div class="heading">
+            <h1>THE CHURCH</h1>
+            <p>A congregation born from a divine vision and prophetic instruction, established through prayer, faith, and obedience to the leading of the Holy Spirit</p>
+        </div>
+        <div class="container">
+            <section class="about">
+                <div class="about-img">
+                    <img src="image/contact.jpg" alt="">
+                </div>
+                <div class="about-content">
+                    <h2>The Prophetic Beginning</h2>
+                    <p>King of Nations Pentecostal Church a.k.a King Jesus Vineyard Deliverance Ministry was inspirationally formed on the 7th of April, 2003. in the metropolis of Port Harcourt, Rivers State, Nigeria. Initially, it was known as Rock of Freedom Deliverance Ministry. As a matter of fact, the Founding Pastors, Rev. Ben Ndubueze saw a vision Our Lord Jesus Christ in an open heaven descending toward him with two beautiful cherubs by His right and left hand, accompanying Him. As they got to approximately thirty or forty meters close to the reverend, they stopped. then Jesus Ordained him and mandated him to go the four ends of the world and preach Him(Jesus Christ) to humanity. He made it abundantly clear to him that people were under chains, yokes, bondage and captivity irrespective of the fact I have set them free. Satan is still holding them to ransom due to their lack of the knowledge of my word. God told him to go and teach them in practical terms all that He has done for them; He mandated him to encourage them so their spirits may not was cold again as a result of the wickedness that men are perpetrating to their fellow men. He warned him to take off the Ministry immediately because the time was short. Apart fromthis copious and satisfactory evidence, avalanche of prophecies have been given by other men of God that testified to this truth. Even his mentor the late Rev. Philip Ategbalor prophesied severally of Rev. Ben Ndubueze's Divine Call....</p>
+                    <a href="" class="read-more">Read More<svg xmlns="http://www.w3.org/2000/svg" height="12px" viewBox="0 -960 960 960" width="35px" fill="#1f1f1f"><path d="m242-200 200-280-200-280h98l200 280-200 280h-98Zm238 0 200-280-200-280h98l200 280-200 280h-98Z"/></svg></a>
+                </div>
+            </section>
+        </div>
+    </section>
+    <footer>
+        <section class="footer">
+            <span class="footer-content">
+                <span class="comment">
+                    <label for="comment">Feedback</label>
+                    <textarea name="comment" id="comment" cols="30" rows="10">Leave us your Feedback here.....</textarea>
+                    <button>Send</button>
+                </span>
+                <span class="socials">
+                    <div>
+                        <h4>follow us@</h4>
+                        <a href=""><img src="image/facebook.svg" alt=""></a>
+                        <a href=""><img src="image/instagram.svg" alt=""></a>
+                        <a href="" class="twitter"><img src="image/x-twitter-brands-solid-full.svg" alt=""></a>
+                    </div>
+                    <article>
+                        <p>&copy King of Nations Church. <br>Designed By: Alozie Fimber(RealestCorp)</p>
+                    </article>
+                </span>
+                <span class="address-contact">
+                    <span class="offices">
+                        <div>
+                            <h4>Church Address</h4>
+                            <p>Church Auditorium @School to Land, Housing Estate, Iriebe,<br>Port Harcourt. Rivers State.</p>
+                        </div>
+                        <div class="contact-method">
+                            <h4>Contacts</h4>
+                            <p><span>Prayer-Line:</span> +2348038864974, +2348033101031 </p>
+                            <p><span>Email:</span> kingjesusvineyard@gmail.com </p>
+                        </div>
+                    </span>               
+                </span>
+            </span>
+        </section>
+    </footer>
+
+    <script>
+        function showSidebar(){
+            const sidebar=document.querySelector('.sidebar')
+            sidebar.style.display='flex'
+        }
+        function hideSidebar(){
+            const sidebar=document.querySelector('.sidebar')
+            sidebar.style.display='none'
+        }
+    </script>
+</body>
+</html>
